@@ -32,6 +32,10 @@ XAMPP / Windows
        │
        │ Transferência
        ▼
+Atualização glpi 11.0.8 ---script atualizar_glpi_11
+       │
+       │ 
+       ▼
 glpidb_migracao
        │
        │ GLPI 11.0.8
@@ -55,16 +59,22 @@ GLPI 10.0.12 → `mysqldump` → geração do `glpi.sql`
 **2. Transferência e importação**
 `glpi.sql` → banco `glpidb_migracao`
 
-**3. Apontamento da aplicação**
+**3. Atualização glpi para 11.0.8**
+Dar permissão de execução
+chmod +x /root/atualizar_glpi.sh
+Executar atualizar_glpi_11
+/root/atualizar_glpi.sh
+
+**4. Apontamento da aplicação**
 GLPI 11.0.8 → banco `glpidb_migracao`
 
-**4. Atualização do banco**
+**5. Atualização do banco**
 Execução do `database:update`
 
-**5. Adequações estruturais**
+**6. Adequações estruturais**
 UTF8MB4, chaves unsigned e migração do Formcreator
 
-**6. Homologação**
+**7. Homologação**
 Validação dos dados, autenticação, chamados, ativos, entidades e demais funcionalidades essenciais.
 
 # ⚙️ Execução Passo a Passo

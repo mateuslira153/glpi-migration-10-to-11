@@ -6,6 +6,8 @@
 #   /usr/share/glpi
 #   /etc/glpi
 #   /var/lib/glpi/files
+# SALVAR SCRIPT COMO atualizar_glpi_11.sh E EXECUTAR COM PERMISSÃO DE ROOT
+# /root/atualizar_glpi.sh
 #------------------------------------------------------------
 
 GLPI_DIR="/usr/share/glpi"

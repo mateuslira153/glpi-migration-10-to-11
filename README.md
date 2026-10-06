@@ -321,3 +321,6 @@ A migração foi concluída com sucesso em ambiente controlado, mantendo o banco
 * Gestão de configuração
 * Estratégia de rollback
 * Preservação do ambiente de origem
+
+
+![alt text](image.png)
